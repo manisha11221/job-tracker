@@ -308,8 +308,8 @@ export default function Home() {
                       <th className="px-4 py-3 text-left text-sm font-semibold">Company</th>
                       <th className="px-4 py-3 text-left text-sm font-semibold">Role</th>
                       <th className="px-4 py-3 text-left text-sm font-semibold">Applied Date (HR)</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold">HR's Log</th>
-                      <th className="px-4 py-3 text-left text-sm font-semibold">Manisha's Log</th>
+                      <th className="px-4 py-3 text-left text-sm font-semibold">HR&apos;s Log</th>
+                      <th className="px-4 py-3 text-left text-sm font-semibold">Manisha&apos;s Log</th>
                       <th className="px-4 py-3 text-left text-sm font-semibold">Actions</th>
                     </tr>
                   </thead>

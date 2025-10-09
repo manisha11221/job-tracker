@@ -283,7 +283,7 @@ export default function Home() {
           </button>
         </div>
 
-      
+
 
         {filteredApplications.length === 0 ? (
           <div className="bg-white rounded-xl shadow-lg p-8 text-center max-w-2xl mx-auto">
@@ -324,69 +324,67 @@ export default function Home() {
                         <td className="px-4 py-4 text-gray-700">
                           {app.applied_date_hr
                             ? new Date(app.applied_date_hr).toLocaleDateString('en-US', {
-                                year: 'numeric',
-                                month: 'short',
-                                day: 'numeric',
-                              })
+                              year: 'numeric',
+                              month: 'short',
+                              day: 'numeric',
+                            })
                             : '—'}
                         </td>
                         <td className="px-4 py-4">
                           <span
-                            className={`inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold ${
-                              app.application_status === 'Applied'
+                            className={`inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold ${app.application_status === 'Applied'
                                 ? 'bg-blue-100 text-blue-800'
                                 : app.application_status === 'Accpted'
-                                ? 'bg-green-100 text-green-800'
-                                : app.application_status === 'Rejected'
-                                ? 'bg-red-100 text-red-800'
-                                : app.application_status === 'Pending'
-                                ? 'bg-yellow-100 text-yellow-800'
-                                : app.application_status === 'Processing'
-                                ? 'bg-purple-100 text-purple-800'
-                                : app.application_status === 'Req. Closed'
-                                ? 'bg-orange-100 text-orange-800'
-                                : app.application_status === 'Processed'
-                                ? 'bg-amber-100 text-amber-800'
-                                : app.application_status === 'Email Sent'
-                                ? 'bg-cyan-100 text-cyan-800'
-                                : app.application_status === 'Interview Scheduled'
-                                ? 'bg-teal-100 text-teal-800'
-                                : app.application_status === 'Offer Received'
-                                ? 'bg-lime-100 text-lime-800'
-                                : 'bg-gray-100 text-gray-800'
-                            }`}
+                                  ? 'bg-green-100 text-green-800'
+                                  : app.application_status === 'Rejected'
+                                    ? 'bg-red-100 text-red-800'
+                                    : app.application_status === 'Pending'
+                                      ? 'bg-yellow-100 text-yellow-800'
+                                      : app.application_status === 'Processing'
+                                        ? 'bg-purple-100 text-purple-800'
+                                        : app.application_status === 'Req. Closed'
+                                          ? 'bg-orange-100 text-orange-800'
+                                          : app.application_status === 'Processed'
+                                            ? 'bg-amber-100 text-amber-800'
+                                            : app.application_status === 'Email Sent'
+                                              ? 'bg-cyan-100 text-cyan-800'
+                                              : app.application_status === 'Interview Scheduled'
+                                                ? 'bg-teal-100 text-teal-800'
+                                                : app.application_status === 'Offer Received'
+                                                  ? 'bg-lime-100 text-lime-800'
+                                                  : 'bg-gray-100 text-gray-800'
+                              }`}
                           >
                             {app.application_status}
                           </span>
                         </td>
-                     <td className="px-4 py-4">
-  {app.manisha_log ? (
-    <div className="flex flex-wrap gap-1">
-      {app.manisha_log.split(', ').map((log, idx) => (
-        <span
-          key={idx}
-          className={`inline-flex px-2 py-1 rounded-full text-xs font-semibold ${
-            log === 'Message Sent'
-              ? 'bg-green-100 text-green-800'
-              : log === 'Call Connected'
-              ? 'bg-orange-100 text-orange-800'
-              : log === 'Email Delivered'
-              ? 'bg-yellow-100 text-yellow-800'
-              : log === 'Followed Up'
-              ? 'bg-blue-100 text-blue-800'
-              : log === 'No Response'
-              ? 'bg-red-100 text-red-800'
-              : 'bg-gray-100 text-gray-800'
-          }`}
-        >
-          {log}
-        </span>
-      ))}
-    </div>
-  ) : (
-    <span className="text-gray-400">—</span>
-  )}
-</td>
+                        <td className="px-4 py-4">
+                          {app.manisha_log ? (
+                            <div className="flex flex-wrap gap-1">
+                              {app.manisha_log.split(', ').map((log, idx) => (
+                                <span
+                                  key={idx}
+                                  className={`inline-flex px-2 py-1 rounded-full text-xs font-semibold ${log === 'Message Sent'
+                                      ? 'bg-green-100 text-green-800'
+                                      : log === 'Call Connected'
+                                        ? 'bg-orange-100 text-orange-800'
+                                        : log === 'Email Delivered'
+                                          ? 'bg-yellow-100 text-yellow-800'
+                                          : log === 'Followed Up'
+                                            ? 'bg-blue-100 text-blue-800'
+                                            : log === 'No Response'
+                                              ? 'bg-red-100 text-red-800'
+                                              : 'bg-gray-100 text-gray-800'
+                                    }`}
+                                >
+                                  {log.replace(/"/g, '&quot;')}
+                                </span>
+                              ))}
+                            </div>
+                          ) : (
+                            <span className="text-gray-400">—</span>
+                          )}
+                        </td>
                         <td className="px-4 py-4 flex gap-2">
                           <button
                             onClick={() => openEditForm(app)}
@@ -623,8 +621,8 @@ export default function Home() {
                       {submitting
                         ? 'Saving...'
                         : editingId
-                        ? '✅ Update Application'
-                        : '✅ Save Application'}
+                          ? '✅ Update Application'
+                          : '✅ Save Application'}
                     </button>
                   </div>
                 </form>

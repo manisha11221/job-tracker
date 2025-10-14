@@ -310,6 +310,7 @@ export default function Home() {
                       <th className="px-4 py-3 text-left text-sm font-semibold">Applied Date (HR)</th>
                       <th className="px-4 py-3 text-left text-sm font-semibold">HR&apos;s Log</th>
                       <th className="px-4 py-3 text-left text-sm font-semibold">Manisha&apos;s Log</th>
+                      <th className="px-4 py-3 text-left text-sm font-semibold">Contact</th>
                       <th className="px-4 py-3 text-left text-sm font-semibold">Actions</th>
                     </tr>
                   </thead>
@@ -385,6 +386,7 @@ export default function Home() {
                             <span className="text-gray-400">—</span>
                           )}
                         </td>
+                        <td className="px-4 py-4 text-gray-700">{app.contact_number}</td>
                         <td className="px-4 py-4 flex gap-2">
                           <button
                             onClick={() => openEditForm(app)}
@@ -479,7 +481,7 @@ export default function Home() {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <div>
                       <label className="block text-sm font-medium text-gray-700 mb-1">
-                        Contact Number
+                        Contact
                       </label>
                       <input
                         type="text"
